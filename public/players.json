@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/bMy9Pqmh/skysports-shaheen-shah-afridi-5537334.jpg",
+    "player_name": "Shaheen Afridi",
+    "player_country": "Pakistan",
+    "playing_role": "Bowler",
+    "rating": 9,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast",
+    "price": "150000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/xtnpsrVc/Virat-Kohli.jpg",
+    "player_name": "Virat Kohli",
+    "player_country": "India",
+    "playing_role": "Batter",
+    "rating": 7,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "50000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/q3y8nZs5/Screenshot-20201020141216-526x416.png",
+    "player_name": "Cris Gayle",
+    "player_country": "West-Indies",
+    "playing_role": "All-rounder",
+    "rating": 7,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "price": "75000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/4gsWDS01/296a8bc6e66f3379a33c3fb8933a0a66.jpg",
+    "player_name": "Abraham Benjamin Villiers",
+    "player_country": "South-Africa",
+    "playing_role": "Wicketkeeper-Batter",
+    "rating": 9,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "100000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/N6PZ9Bjk/tamim-iqbal-1541503707.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "rating": 9,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": "120000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/v4tC5qPd/Shakib-Al-Hasan.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 10,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm orthodox",
+    "price": "200000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/RkVtJRff/dwayne-bravo-csk1-1727521364.jpg",
+    "player_name": "Dwayne Bravo",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium-fast",
+    "price": "100000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/s91j4Y8S/images.jpg",
+    "player_name": "Abhishek Sharma",
+    "player_country": "India",
+    "playing_role": "Wicketkeeper-Batter",
+    "rating": 7,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": "75000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/SZhQ2CS/638157880059252356-640x480.webp",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 9,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast-medium",
+    "price": "150000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/4ZPGmrRL/392766.webp",
+    "player_name": "Mahmudullah Riyad",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off-break",
+    "price": "80000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/RGh6PXn2/images-1.jpg",
+    "player_name": "Maxwell",
+    "player_country": "Australia",
+    "playing_role": "All-rounder",
+    "rating": 7,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off-break",
+    "price": "70000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Ngf3TBkj/images-2.jpg",
+    "player_name": "David Warner",
+    "player_country": "Australia",
+    "playing_role": "Batter",
+    "rating": 8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "85000 USD"
+  }
+]
